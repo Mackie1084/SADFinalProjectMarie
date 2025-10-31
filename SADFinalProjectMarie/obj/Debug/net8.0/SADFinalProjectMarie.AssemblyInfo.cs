@@ -16,7 +16,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SADFinalProjectMarie")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2c649e44f4299c1edf654a0b4a7122e640e92dce")]
 [assembly: System.Reflection.AssemblyProductAttribute("SADFinalProjectMarie")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SADFinalProjectMarie")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
